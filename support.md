@@ -6,7 +6,7 @@ permalink: /support
 
 # Notch Support
 
-Email: [mmustafaa.guldenn@gmail.com](mailto:mmustafaa.guldenn@gmail.com). We usually reply within two working days.
+Email: [mmustafaa.guldenn@gmail.com](mailto:mmustafaa.guldenn@gmail.com).
 
 ## Common questions
 
