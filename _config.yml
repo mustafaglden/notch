@@ -1,3 +1,12 @@
 title: Notch
 description: A private GLP-1 log for iPhone
 theme: minima
+url: https://mustafaglden.github.io
+baseurl: /notch
+plugins:
+  - jekyll-seo-tag
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og.png
