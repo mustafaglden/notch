@@ -8,7 +8,7 @@ permalink: /
 
 # Notch: GLP-1 Tracker
 
-A simple, private log for people on GLP-1 medication. Log your shot or pill in two taps, keep your weight and side effects next to your doses, and keep it all on your iPhone. No account needed.
+A simple, private log for people on GLP-1 medication. Log your shot or pill in two taps, keep your weight and side effects next to your doses, and keep it all on your own devices. Works on iPhone, iPad and Apple Watch. No account needed.
 
 - [Support](support)
 - [Privacy Policy](privacy)

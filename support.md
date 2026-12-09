@@ -17,7 +17,7 @@ Open Settings in Notch and tap **Restore purchases**, signed in with the Apple A
 Subscriptions are managed by Apple: open the Settings app on your iPhone, tap your name, then **Subscriptions**, and choose Notch. Cancel at least 24 hours before the end of the current period.
 
 **Where is my data? Can I move it to a new phone?**
-Everything you log stays on your iPhone; Notch has no account or server. Pro users can export everything as CSV from Settings. If you delete the app, your entries are deleted with it.
+Everything you log stays on your own devices — your iPhone or iPad, and a short summary on your Apple Watch if you use Notch there; Notch has no account or server. Pro users can export everything as CSV from Settings. If you delete the app, your entries are deleted with it.
 
 **How do I erase everything?**
 Settings → **Erase all entries**.
