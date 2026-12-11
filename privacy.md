@@ -6,7 +6,7 @@ permalink: /privacy
 
 # Notch Privacy Policy
 
-_Last updated: 9 December 2026_
+_Last updated: 11 December 2026_
 
 Notch is a personal log for people using GLP-1 medication. This page explains what the app does and does not do with information.
 
@@ -16,6 +16,11 @@ Everything you log — your medication, doses, injection sites, weight, side eff
 If you use Notch on Apple Watch, your iPhone sends your paired watch a short summary — your medication and dose, when you last took it, your schedule and your latest weight — so the watch can show your next dose. Doses and weigh-ins you log on the watch are sent to your iPhone and stored there. This goes directly between your own devices through Apple's WatchConnectivity; it does not pass through any server of ours.
 
 If you delete the app, your entries are deleted with it. You can also erase them at any time in Settings → Erase all entries.
+
+## Apple Health
+If you turn on Settings → Sync with Apple Health, Notch saves the weigh-ins, protein and water you log to Apple Health, and adds weigh-ins that other apps (for example a smart scale) saved to Apple Health to your weight chart. Health is on your own iPhone; this exchange does not pass through any server, and you choose in the Health app which data Notch may read or write.
+
+Data from Apple Health is used only to show your own log in Notch. It is never sent to us or to anyone else, never used for advertising, and never included in the anonymous usage statistics described below. If you erase your entries in Notch, what Notch saved to Apple Health is removed too; weigh-ins from other apps stay in Health.
 
 ## Anonymous usage statistics
 To understand which parts of the app are used, Notch sends anonymous usage events through Google Analytics for Firebase. These events say things like "the setup was completed", "the Trends tab was opened" or "a yearly plan was purchased".
